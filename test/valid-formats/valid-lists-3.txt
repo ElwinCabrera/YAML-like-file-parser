@@ -1,0 +1,7 @@
+  test-list-2:
+    - list items
+    - can be
+    - mixed with
+    - sub elements
+    sub-element-a:
+      sub-sub-element-aa: [a, cleaner, list, representation]

@@ -1,0 +1,8 @@
+test-comments:
+  #test-comment-1: this whole line should be ignored
+  test-comment-2: only part of this #line should be ignored
+  test-comment-3: "comment symbols # inside a string are ok "
+  test-comment-3: 'comment symbols # inside a string are ok'
+  test-comment-4: "Comment symbol is after a string" #ignored line
+  test-comment-5: # "Comment symbol before string"
+  "test-comment-6": # " comment symbol between two valid quotes. everything after comment should be ignored"

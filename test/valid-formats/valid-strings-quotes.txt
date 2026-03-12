@@ -1,0 +1,7 @@
+test-strings-and-quotes:
+  test-quotes-1: "test-string-qwertyuiopasdfghjklzxcvbnmQWERTYUIOPASDFGHJKLZXCVBNM1234567890`~!@#$%^&*()_+[]\{}|;':,./<>?"
+  test-quotes-2: test-string w/o quotes -qwertyuiopasdfghjklzxcvbnmQWERTYUIOPASDFGHJKLZXCVBNM1234567890`~!@#$%^&*()_+[]\{}|;':,./<>?
+  test-quotes-3: 'test-string "w/ single quote out and double quotes in"-qwertyuiopasdfghjklzxcvbnmQWERTYUIOPASDFGHJKLZXCVBNM1234567890`~!@#$%^&*()_+[]\{}|;':,./<>?'
+  test-quotes-4: "test-string 'w/ double quote out and single quotes in'-qwertyuiopasdfghjklzxcvbnmQWERTYUIOPASDFGHJKLZXCVBNM1234567890`~!@#$%^&*()_+[]\{}|;':,./<>?"
+
+  "test-quotes-5": element name has quotes

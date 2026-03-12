@@ -1,0 +1,80 @@
+test-elements:
+  test-element-1: this is an element
+  test-element-2: an element must have a name/tag and followed by ":"
+  test-element-3   : and element can have no value (empty element)
+  test-element-4:
+  test-element-5:
+    sub-element-a: or they can have a sub element or list items
+    sub-element-b: or they can have both sub elements and list items
+    sub-element-c: sub elements and list items must all have the same indent level
+    sub-element-d: sub elements can have other sub elements
+    sub-element-d: list items must begin with "- "
+  test-element-6: for now an element can have a value
+    sub-element-b: and sub elements and list items
+
+
+
+test-comments:
+  #test-comment-1: this whole line should be ignored
+  test-comment-2: only part of this #line should be ignored
+  test-comment-3: "comment symbols # inside a string are ok "
+  test-comment-3: 'comment symbols # inside a string are ok'
+  test-comment-4: "Comment symbol is after a string" #ignored line
+  test-comment-5: # "Comment symbol before string"
+  "test-comment-6": # " comment symbol between two valid quotes. everything after comment should be ignored"
+
+test-strings-and-quotes:
+  test-quotes-1: "test-string-qwertyuiopasdfghjklzxcvbnmQWERTYUIOPASDFGHJKLZXCVBNM1234567890`~!@#$%^&*()_+[]\{}|;':,./<>?"
+  test-quotes-2: test-string w/o quotes -qwertyuiopasdfghjklzxcvbnmQWERTYUIOPASDFGHJKLZXCVBNM1234567890`~!@#$%^&*()_+[]\{}|;':,./<>?
+  test-quotes-3: 'test-string "w/ single quote out and double quotes in"-qwertyuiopasdfghjklzxcvbnmQWERTYUIOPASDFGHJKLZXCVBNM1234567890`~!@#$%^&*()_+[]\{}|;':,./<>?'
+  test-quotes-4: "test-string 'w/ double quote out and single quotes in'-qwertyuiopasdfghjklzxcvbnmQWERTYUIOPASDFGHJKLZXCVBNM1234567890`~!@#$%^&*()_+[]\{}|;':,./<>?"
+
+  "test-quotes-5": element name has quotes
+
+
+
+
+
+test-lists:
+  test-list-1:
+    - all these
+    - individual dashed
+    - lines belong
+    - to test-list-1
+    - and stored as a list
+    - if the next list item is
+      - at  a deeper indent level
+        - then it is treated belonging
+          - to the same list as the
+          - one before it.
+      - Also, list items can be empty and will be skipped.
+    -
+
+  test-list-2:
+    - list items
+    - can be
+    - mixed with
+    - sub elements
+    sub-element-a:
+      sub-sub-element-aa: [a, cleaner, list, representation]
+    -
+
+  test-list-2:
+    - my list owner has
+    - list items
+    - and other elements mixed together
+    test-list-2a: some element
+    test-list-2b:
+    sub-elem-2ba: [this, is also, a, list, in, different, format]
+    sub-elem-2bb: ["even", "more", '"types"', "of", "list", "formats"]
+    sub-elem-2bc:
+      - sub-sub-element has list before
+      sub-sub-elem-2bca:
+        - with a list
+        - stuff too
+      - and after
+    - more elements with list items
+    - another just in case
+    - original parent with more list item
+    - did i mention this mess is valid
+    test-list-2c: "[this, is, a string, not a, list]"

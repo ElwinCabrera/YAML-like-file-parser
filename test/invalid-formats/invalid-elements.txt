@@ -1,0 +1,8 @@
+invalid-elements-or-lists:
+      "duty 1"
+      "duty 2"
+      "Duty 3"
+      invalid-element-or list
+
+invalid-element   # <- missing ':'
+    this-element-is-not-a-child: value

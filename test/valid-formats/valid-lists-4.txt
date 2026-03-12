@@ -1,0 +1,19 @@
+  test-list-root:
+    - my list owner has
+    - list items
+    - and other elements mixed together.
+    test-list-2a: some element
+    test-list-2b:
+    sub-elem-2ba: [this, is, also, a, list, in, different, format]
+    sub-elem-2bb: ["even", "more", '"types"', "of", "list", "formats"]
+    sub-elem-2bc:
+      - sub-sub-element-2bc has a list item before
+      sub-sub-elem-2bca:
+        - more list items
+        - even more list items
+      - and after
+    - This list item belongs to 'test-list-root'
+    - another list item belonging to 'test-list-root'
+    - another list item belonging to root element
+    - did i mention this mess is valid
+    test-list-2c: "[this, is, a string, not a, list]"

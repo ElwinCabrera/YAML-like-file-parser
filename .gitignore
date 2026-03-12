@@ -1,0 +1,6 @@
+build/
+todo.txt
+todos.txt
+compile_commands.json
+.kateproject
+.cache/

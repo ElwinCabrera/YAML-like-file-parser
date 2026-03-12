@@ -1,0 +1,6 @@
+invalid-structure:
+    element1: value
+    element2: value
+    element3:
+        element4: value
+  invalid-element5: value

@@ -1,0 +1,8 @@
+invalid-list-structure:
+    element1: value
+        - list item 1
+      - invalid list item 2
+
+
+- this is an invalid list item, every list must have a parent
+[this, is, also, invalid, must, have, a, parent]

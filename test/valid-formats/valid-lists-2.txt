@@ -1,0 +1,13 @@
+  test-list-1:
+    - all these
+    - individual dashed
+    - lines belong
+    - to 'test-list-1'
+    - and stored as a list
+    - if the next list item is
+      - at  a deeper indent level
+        - then, it is treated belonging
+          - to the same list as the
+          - one before it.
+      - Also, list items can be empty and will be skipped.
+    -

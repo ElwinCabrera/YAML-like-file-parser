@@ -1,0 +1,18 @@
+test-elements:
+  test-element-1: this is an element
+  test-element-2: an element must have a name/tag and followed by ":"
+  test-element-3   : and element can have no value (empty element)
+  test-element-4:
+  test-element-5:
+    sub-element-a: or they can have a sub element or list items
+    sub-element-b: or they can have both sub elements and list items
+    sub-element-c: sub elements and list items must all have the same indent level
+    sub-element-d: sub elements can have other sub elements
+    sub-element-d: list items must begin with "- "
+  test-element-6: for now an element can have a value
+    sub-element-b: and sub elements and list items
+
+
+
+
+  test-element-7: white space does not matter
